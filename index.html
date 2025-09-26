@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Interactive card details form</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <script defer src="./main.js"></script>
+  <!--parte de adelante de la tarjeta-->
+  <main class="main_container">
+    <section class="main_container_section">
+      <div class="card">
+        <img class="card_logo" src="./images/card-logo.svg" alt="card-logo">
+        <p class="card_number"> 0000 0000 0000 0000</p>
+        <div class="card_detail">
+          <p class="card_detail_name"> Jane Appleseed</p>
+          <p><span class="card_month">00</span>/<span class="card_year">00</span></p>
+        </div>
+      </div>
+
+       <!--parte de atras tarjeta-->
+       <div class="card_back">
+         <p class="card_back_cvc">000</p>
+       </div>
+    </section>
+
+    <section class="main_container_form_section">
+      <form class="form" action="">
+        <label class="form_label" for="cardholder"> Cardholder Name
+        </label> <!--elLabelSeEnLazaConElId-->
+        <input class="form_input" type="text" name="cardholder" id="cardholder" placeholder="e.g. Jane Appleseed">
+        <div class="form_cardholder_error error"></div>
+
+        <label class="form_label" for="cardNumber"> Card Number</label>
+        <input id="cardNumber" class="form_input" type="text" name="cardNumber" maxlength="19" placeholder=" e.g. 1234 5678 9123 0000"><!--maxlength:paraEspecificarQueSeVaUtilizar19caracteres-->
+        <div class="form_inputnumber_error error"></div>
+
+        <div class="form_date_cvc">
+          <label  class="form_label" for="cardMonth">Exp. Date (MM/YY)</label>
+
+          <label  class="form_label" for="cardCvc">CVC</label>
+          <div class="form_date">
+            <input class="form_input" type="text" maxlength="2" name="cardMonth" id="cardMonth"  placeholder="MM">
+            <input class="form_input" type="text" placeholder="YY" maxlength="2" name="cardYear" id="cardYear">
+          </div>
+            <input  class="form_input" type="text" placeholder=" e.g. 123" maxlength="3" name="cardCvc" id="cardCvc">
+          <!--para los errores se laman con javascript-->
+           <div class="form_errors_container">
+            <div class="form_input_mm_error error"></div>
+            <div class="form_input_yy_error error"></div>
+           </div>
+            <div class="form_input_cvc_error error"></div>
+        </div>
+
+        <input class="form_submit" type="submit" value="Confirm">
+      </form>
+   
+  <section class="thanks_section">
+     <img class="thanks_section_img" src="./images/icon-complete.svg" alt="icon-complete">
+     <h1 class="thanks_section_title">Thank you!</h1>
+     <p class="thanks_section_text">  We've added your card details</p>
+     <button class="thanks_section_button">Continue</button>
+  </section>
+
+</section>
+</main>  
+ 
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">John William Lara Bello</a>.
+  </footer>
+</body>
+</html>
